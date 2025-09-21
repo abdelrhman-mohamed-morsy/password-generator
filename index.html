@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- <form action="">
+      <input type="text" id="test" >
+<button>coppy</button>
+    </form> -->
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Password Generator</title>
+</head>
+<body>
+<div>
+  <h2>Password Generator</h2>
+
+  <input type="text" id="password" readonly>
+  <button onclick="copyPassword()">📋</button>
+
+  <br><br>
+
+  <label for="length">Character Length: </label>
+  <input type="range" id="length" min="1" max="20" value="10" oninput="document.getElementById('lengthValue').textContent=this.value">
+  <span id="lengthValue">10</span>
+
+  <br><br>
+
+  
+  <label><input type="checkbox" id="uppercase"> Include Uppercase Letters</label><br>
+  <label><input type="checkbox" id="lowercase"> Include Lowercase Letters</label><br>
+  <label><input type="checkbox" id="numbers"> Include Numbers</label><br>
+  <label><input type="checkbox" id="symbols"> Include Symbols</label><br><br>
+
+
+  <button onclick="generatePassword()">GENERATE →</button>
+
+</div>
+</body>
+</html>
+  <script type="text/javascript" src="js/main.js" ></script>  
+</body>
+</html>
